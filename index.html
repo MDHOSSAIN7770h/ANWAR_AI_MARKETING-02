@@ -1,0 +1,1277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ANWAR_AI_MARKETING — All-in-One AI & Neuromarketing Command Center</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Golden Top Bar -->
+  <header class="top-bar">
+    <div class="top-bar-left">
+      <div class="top-bar-logo">AM</div>
+      <div>
+        <div class="top-bar-title">ANWAR_AI_MARKETING</div>
+        <div class="top-bar-sub">Pro AI Marketing &amp; Neuromarketing Command Center • বাংলা &amp; English</div>
+      </div>
+    </div>
+    <div class="top-bar-right">
+      <a href="https://mdhossain7770h.github.io/massbd-portal/index.html" target="_blank" rel="noopener" class="top-canva-btn" style="background:#065f46;color:#ffffff;border-color:#fde68a;">💵 USD AND POUND INCOME ↗</a>
+      <a href="https://www.canva.com" target="_blank" rel="noopener" class="top-canva-btn">🎨 Open Canva (1-Click) ↗</a>
+      <span class="top-bar-badge">👑 100% Free • Zero Key Required</span>
+    </div>
+  </header>
+
+  <div class="app-shell">
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-logo">AM</div>
+        <div>
+          <h1>ANWAR_AI_MARKETING</h1>
+          <p>AI + Neuromarketing • EN & বাংলা</p>
+        </div>
+      </div>
+
+      <!-- Male & Female AI Consultant Avatar Switcher -->
+      <div class="avatar-switcher">
+        <div class="avatar-switcher-title">AI Consultant Avatar</div>
+        <div class="avatar-toggle-grid">
+          <button type="button" class="avatar-choice active" id="avatar-btn-male" data-avatar="male">
+            <span id="avatar-preview-male"></span>
+            <span>Male • Anwar</span>
+          </button>
+          <button type="button" class="avatar-choice" id="avatar-btn-female" data-avatar="female">
+            <span id="avatar-preview-female"></span>
+            <span>Female • Sara</span>
+          </button>
+        </div>
+      </div>
+
+      <nav class="nav-list">
+        <button class="nav-btn active" data-panel="consult">
+          <span>💬 CHAT</span>
+          <span class="pill">Web + DB</span>
+        </button>
+        <button class="nav-btn" data-panel="specialists">
+          <span>✨ 6 Specialist Agents</span>
+          <span class="pill">Free AI</span>
+        </button>
+        <button class="nav-btn" data-panel="free-ai-hub">
+          <span>🌐 9 Free AIs Hub</span>
+          <span class="pill">No Limit</span>
+        </button>
+        <button class="nav-btn" data-panel="agent">
+          <span>🎯 Interactive Pro Wizard</span>
+          <span class="pill">5-Step</span>
+        </button>
+        <button class="nav-btn" data-panel="product-marketing">
+          <span>🛍️ Product Marketing</span>
+          <span class="pill">Product</span>
+        </button>
+        <button class="nav-btn" data-panel="service-marketing">
+          <span>🤝 Service Marketing</span>
+          <span class="pill">Service</span>
+        </button>
+        <button class="nav-btn" data-panel="training">
+          <span>🎓 Marketing Training</span>
+          <span class="pill" id="training-progress-pill">0/6</span>
+        </button>
+        <button class="nav-btn" data-panel="facebook">
+          <span>📘 Facebook Content</span>
+          <span class="pill">FB</span>
+        </button>
+        <button class="nav-btn" data-panel="youtube">
+          <span>▶️ YouTube Content</span>
+          <span class="pill">YT</span>
+        </button>
+        <button class="nav-btn" data-panel="instagram">
+          <span>📸 Instagram Content</span>
+          <span class="pill">IG</span>
+        </button>
+        <button class="nav-btn" data-panel="any-promo">
+          <span>📣 Any Promotional Content</span>
+          <span class="pill">Pure Text</span>
+        </button>
+        <button class="nav-btn" data-panel="promo">
+          <span>✍️ Promo Generator</span>
+          <span class="pill">EN + বাংলা</span>
+        </button>
+        <button class="nav-btn" data-panel="studio">
+          <span>🎬 AI Creative Studio</span>
+          <span class="pill">Pic/Aud/Vid</span>
+        </button>
+        <a href="https://mdhossain7770h.github.io/massbd-portal/index.html" target="_blank" rel="noopener" class="nav-btn" style="text-decoration:none;background:rgba(15,118,110,0.12);border-color:#0f766e;color:#065f46;">
+          <span>💵 USD AND POUND INCOME</span>
+          <span class="pill" style="background:#0f766e;color:#fff;">Open ↗</span>
+        </a>
+        <button class="nav-btn" data-panel="admin">
+          <span>🔐 Admin Panel</span>
+          <span class="pill" id="admin-status-pill">Locked</span>
+        </button>
+        <button class="nav-btn" id="nav-btn-tools" data-panel="tools" style="display:none;">
+          <span>🧰 Free AI Tools</span>
+          <span class="pill" id="tool-count-pill">30 Free</span>
+        </button>
+        <button class="nav-btn" id="nav-btn-logics" data-panel="logics" style="display:none;">
+          <span>📈 Marketing Logics</span>
+          <span class="pill">14 Pro + ROI</span>
+        </button>
+        <button class="nav-btn" id="nav-btn-neuro" data-panel="neuro" style="display:none;">
+          <span>🧠 Neuromarketing Lab</span>
+          <span class="pill">12 Triggers</span>
+        </button>
+      </nav>
+
+      <div class="api-box">
+        <div style="font-size:12px;font-weight:800;color:#7c5804;margin-bottom:6px;">🎨 1-Click Design Studio</div>
+        <a href="https://www.canva.com" target="_blank" rel="noopener" class="btn" style="width:100%;text-decoration:none;padding:9px 12px;font-size:13px;">Open Canva Free ↗</a>
+        <small>100% Free • No API Key • No Paid Credits Required</small>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <main class="main">
+      <!-- 0. DIRECT MARKETING CONSULTANCY CHAT (WEB SEARCH + FAQ DB — EN & বাংলা) -->
+      <section id="panel-consult" class="panel active">
+        <div class="section-header">
+          <h2>💬 Direct Marketing Consultancy Chat (বাংলা + English)</h2>
+          <p>Chat directly with your AI Marketing Consultant! Answers in <strong>Both Bangla & English</strong> by combining <strong>Live Internet Search</strong> + our <strong>25+ Marketing FAQ, Neuromarketing & Free AI Tools Database</strong>.</p>
+        </div>
+
+        <div class="card">
+          <div class="filter-bar" style="margin-bottom:12px;">
+            <label for="consult-lang" style="font-size:13px;font-weight:700;color:#292524;">Reply Language:</label>
+            <select id="consult-lang" style="max-width:230px;">
+              <option value="both" selected>🇧🇩+🇬🇧 Both (বাংলা + English)</option>
+              <option value="bn">🇧🇩 বাংলা Only</option>
+              <option value="en">🇬🇧 English Only</option>
+            </select>
+            <label style="display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;color:#065f46;cursor:pointer;background:#ecfdf5;padding:8px 12px;border-radius:10px;border:1px solid #6ee7b7;">
+              <input type="checkbox" id="consult-web" checked style="width:auto;" />
+              🌐 Live Internet Search ON
+            </label>
+          </div>
+
+          <div class="chip-row" id="consult-faq-chips">
+            <button class="chip" data-q="Why are my Facebook ads getting messages but no sales?">❓ Messages but No Sales?</button>
+            <button class="chip" data-q="কম বাজেটে মার্কেটিং কীভাবে শুরু করব?">🇧🇩 কম বাজেটে মার্কেটিং শুরু</button>
+            <button class="chip" data-q="How to reduce Facebook ad cost CPA and CPM?">📉 Reduce FB Ad Cost</button>
+            <button class="chip" data-q="কাস্টমার দাম বেশি বললে কীভাবে উত্তর দেব?">💰 'দাম বেশি' অবজেকশন উত্তর</button>
+            <button class="chip" data-q="How to use Neuromarketing psychology in pricing?">🧠 Neuromarketing Pricing</button>
+            <button class="chip" data-q="How to make viral Facebook Reels and TikTok videos?">🎬 Viral Reels Formula</button>
+          </div>
+
+          <div class="chat-wrap">
+            <div class="chat-messages" id="consult-messages"></div>
+
+            <!-- Attached Picture / Audio Preview Bar -->
+            <div id="consult-attach-preview" class="attach-preview-bar"></div>
+
+            <form id="consult-form" class="chat-input-row">
+              <input type="file" id="consult-image-input" accept="image/*" style="display:none;" />
+              <input type="file" id="consult-audio-input" accept="audio/*" style="display:none;" />
+
+              <button type="button" id="btn-consult-img" class="chat-media-btn" title="Add Picture Input (ছবি যুক্ত করুন)">🖼️</button>
+              <button type="button" id="btn-consult-mic" class="chat-media-btn" title="Voice Audio Input — Speak in Bangla or English (ভয়েস ইনপুট)">🎙️</button>
+              <button type="button" id="btn-consult-audio" class="chat-media-btn" title="Upload Audio File (অডিও ফাইল যুক্ত করুন)">🎵</button>
+
+              <input type="text" id="consult-input" placeholder="Ask in English or বাংলা, speak via 🎙️, or attach 🖼️ picture / 🎵 audio..." autocomplete="off" />
+              <button type="submit" class="btn">Ask Consultant 🚀</button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- 0B. 6 SPECIALIZED FREE AI AGENTS (WRITING, PICTURE, RESEARCH PAPER, ESSAY, NOTE, BOOK COVER) -->
+      <section id="panel-specialists" class="panel">
+        <div class="section-header" style="display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:12px;">
+          <div>
+            <h2>✨ 6 Specialized 100% Free AI Agents (Auto-Rotation • Zero Key)</h2>
+            <p>Dedicated agents for <strong>Writing Content</strong>, <strong>Making Live AI Pictures</strong>, <strong>Research Papers</strong>, <strong>Essays</strong>, <strong>Study Notes</strong>, and <strong>Book Covers</strong> — with 1-click Canva integration.</p>
+          </div>
+          <a href="https://www.canva.com" target="_blank" rel="noopener" class="btn btn-accent" style="text-decoration:none;">🎨 Open Canva (1-Click) ↗</a>
+        </div>
+
+        <div class="subtabs" id="spec-subtabs">
+          <button class="subtab-btn active" data-spectab="writer">✍️ Writing Content</button>
+          <button class="subtab-btn" data-spectab="picture">🎨 Make Picture (Live AI)</button>
+          <button class="subtab-btn" data-spectab="research">📄 Research Paper</button>
+          <button class="subtab-btn" data-spectab="essay">📝 Essay Maker</button>
+          <button class="subtab-btn" data-spectab="note">📒 Note Maker</button>
+          <button class="subtab-btn" data-spectab="bookcover">📕 Book Cover Maker</button>
+        </div>
+
+        <!-- Agent 1: Writing Content (Auto-Rotation) -->
+        <div id="spectab-writer" class="subpanel active">
+          <div class="grid-2">
+            <div class="card">
+              <div class="form-group">
+                <label for="sp-w-topic">What content do you want to write? (বিষয় লিখুন)</label>
+                <input type="text" id="sp-w-topic" value="How Small Businesses Can Grow Faster With Free AI Tools" />
+              </div>
+              <div class="grid-2">
+                <div class="form-group">
+                  <label for="sp-w-type">Content Type</label>
+                  <select id="sp-w-type">
+                    <option value="SEO Blog Article">SEO Blog Article</option>
+                    <option value="Marketing Sales Copy">Marketing Sales Copy</option>
+                    <option value="Social Media Story & Post">Social Media Story &amp; Post</option>
+                    <option value="Email Newsletter">Email Newsletter</option>
+                    <option value="Product Description">Product Description</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="sp-w-tone">Tone</label>
+                  <select id="sp-w-tone">
+                    <option value="Persuasive & Engaging">Persuasive &amp; Engaging</option>
+                    <option value="Professional & Authoritative">Professional &amp; Authoritative</option>
+                    <option value="Friendly & Conversational">Friendly &amp; Conversational</option>
+                    <option value="Storytelling & Emotional">Storytelling &amp; Emotional</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="sp-w-lang">Language (ভাষা)</label>
+                <select id="sp-w-lang">
+                  <option value="both" selected>Both (বাংলা + English)</option>
+                  <option value="bn">বাংলা Only</option>
+                  <option value="en">English Only</option>
+                </select>
+              </div>
+              <button id="btn-sp-write" class="btn" style="width:100%;">🔄 Auto-Rotate &amp; Write Content</button>
+            </div>
+            <div class="card">
+              <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+                <strong style="font-size:13px;">Generated Content</strong>
+                <span class="badge badge-green" id="sp-w-engine">Auto-Rotation Ready</span>
+              </div>
+              <div id="sp-w-out" class="output-box">Click "Auto-Rotate &amp; Write Content" — automatically rotates across free no-key AI engines!</div>
+              <div class="btn-row">
+                <button class="btn btn-secondary copy-target" data-target="sp-w-out">📋 Copy</button>
+                <button id="btn-sp-w-speak" class="btn btn-accent">🔊 Listen</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Agent 2: Live AI Picture Making Agent -->
+        <div id="spectab-picture" class="subpanel">
+          <div class="grid-2">
+            <div class="card">
+              <h3 style="margin-bottom:8px;font-size:16px;">🤖 Picture Agent asks: What picture should I create for you?</h3>
+              <div class="form-group">
+                <label for="sp-p-prompt">Describe Your Picture (ছবিতে কী দেখতে চান তা লিখুন)</label>
+                <textarea id="sp-p-prompt" rows="3" placeholder="e.g., A luxury perfume bottle on golden sand with sunset light...">Luxury organic honey glass jar on rustic wooden table with golden sunlight and honeybees</textarea>
+              </div>
+              <div class="grid-2">
+                <div class="form-group">
+                  <label for="sp-p-style">Art / Photo Style</label>
+                  <select id="sp-p-style">
+                    <option value="photorealistic commercial photography">Photorealistic Commercial Photo</option>
+                    <option value="3D Pixar-style digital render">3D Glossy Render</option>
+                    <option value="cinematic digital illustration">Cinematic Digital Illustration</option>
+                    <option value="minimalist flat vector poster">Minimalist Poster Art</option>
+                    <option value="watercolor oil painting">Artistic Oil / Watercolor</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="sp-p-mood">Lighting &amp; Mood</label>
+                  <select id="sp-p-mood">
+                    <option value="warm golden hour studio">Warm Golden Hour</option>
+                    <option value="bright clean daylight">Bright Clean Studio</option>
+                    <option value="dramatic neon luxury">Dramatic Luxury Neon</option>
+                    <option value="soft pastel aesthetic">Soft Pastel Aesthetic</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="sp-p-ratio">Image Size / Ratio</label>
+                <select id="sp-p-ratio">
+                  <option value="1:1">1:1 Square (Facebook / Instagram)</option>
+                  <option value="16:9">16:9 Landscape (YouTube Thumbnail)</option>
+                  <option value="9:16">9:16 Vertical (Reels / TikTok / Story)</option>
+                  <option value="4:5">4:5 Portrait (High-CTR Ad)</option>
+                </select>
+              </div>
+              <button id="btn-sp-pic" class="btn" style="width:100%;">🎨 Generate Real AI Picture Now (100% Free)</button>
+            </div>
+            <div class="card">
+              <div id="sp-p-stage" class="gen-img-stage">
+                <div style="color:#57534e;font-size:14px;">Describe your picture on the left and click <strong>Generate Real AI Picture Now</strong>.<br/>Powered by 100% Free No-Key AI Image Generation!</div>
+              </div>
+              <div class="btn-row">
+                <a id="btn-sp-pic-dl" href="#" target="_blank" rel="noopener" class="btn btn-secondary" style="text-decoration:none;display:none;">💾 Open / Download Full Image</a>
+                <button id="btn-sp-pic-regen" class="btn btn-secondary" style="display:none;">🔄 New Variation</button>
+                <a href="https://www.canva.com" target="_blank" rel="noopener" class="btn btn-accent" style="text-decoration:none;">🎨 Edit in Canva ↗</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Agent 3: Research Paper Agent -->
+        <div id="spectab-research" class="subpanel">
+          <div class="grid-2">
+            <div class="card">
+              <div class="form-group">
+                <label for="sp-r-topic">Research Paper Topic (গবেষণার বিষয়)</label>
+                <input type="text" id="sp-r-topic" value="Impact of Neuromarketing and Free AI Tools on SME Growth" />
+              </div>
+              <div class="grid-2">
+                <div class="form-group">
+                  <label for="sp-r-level">Academic Level</label>
+                  <select id="sp-r-level">
+                    <option value="Undergraduate">Undergraduate</option>
+                    <option value="Master's / Thesis">Master's / Thesis</option>
+                    <option value="Journal / Conference">Journal / Conference</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="sp-r-cite">Citation Style</label>
+                  <select id="sp-r-cite">
+                    <option value="APA 7th">APA 7th Edition</option>
+                    <option value="IEEE">IEEE Style</option>
+                    <option value="MLA">MLA Style</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="sp-r-lang">Language (ভাষা)</label>
+                <select id="sp-r-lang">
+                  <option value="both" selected>Both (বাংলা + English)</option>
+                  <option value="bn">বাংলা Only</option>
+                  <option value="en">English Only</option>
+                </select>
+              </div>
+              <button id="btn-sp-research" class="btn" style="width:100%;">📄 Generate Research Paper (Web + Free AI)</button>
+            </div>
+            <div class="card">
+              <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+                <strong style="font-size:13px;">Structured Research Paper</strong>
+                <span class="badge badge-green" id="sp-r-engine">Ready</span>
+              </div>
+              <div id="sp-r-out" class="output-box">Click "Generate Research Paper" for Abstract, Literature Review, Methodology, Analysis &amp; References...</div>
+              <div class="btn-row">
+                <button class="btn btn-secondary copy-target" data-target="sp-r-out">📋 Copy Paper</button>
+                <a href="https://zbib.org" target="_blank" rel="noopener" class="btn btn-secondary" style="text-decoration:none;">📚 Format Citations (ZoteroBib) ↗</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Agent 4: Essay Maker Agent -->
+        <div id="spectab-essay" class="subpanel">
+          <div class="grid-2">
+            <div class="card">
+              <div class="form-group">
+                <label for="sp-e-topic">Essay Topic (রচনা / প্রবন্ধের বিষয়)</label>
+                <input type="text" id="sp-e-topic" value="How Free Artificial Intelligence Is Transforming Modern Education" />
+              </div>
+              <div class="grid-2">
+                <div class="form-group">
+                  <label for="sp-e-type">Essay Type</label>
+                  <select id="sp-e-type">
+                    <option value="Argumentative">Argumentative</option>
+                    <option value="Expository">Expository</option>
+                    <option value="Persuasive">Persuasive</option>
+                    <option value="Descriptive">Descriptive</option>
+                    <option value="Narrative">Narrative</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="sp-e-len">Length</label>
+                  <select id="sp-e-len">
+                    <option value="Short (~400 words)">Short (~400 words)</option>
+                    <option value="Medium (~700 words)" selected>Medium (~700 words)</option>
+                    <option value="Detailed (~1200 words)">Detailed (~1200 words)</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="sp-e-lang">Language (ভাষা)</label>
+                <select id="sp-e-lang">
+                  <option value="both" selected>Both (বাংলা + English)</option>
+                  <option value="bn">বাংলা Only</option>
+                  <option value="en">English Only</option>
+                </select>
+              </div>
+              <button id="btn-sp-essay" class="btn" style="width:100%;">📝 Generate Essay (Auto-Rotate Free AI)</button>
+            </div>
+            <div class="card">
+              <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+                <strong style="font-size:13px;">Generated Essay</strong>
+                <span class="badge badge-green" id="sp-e-engine">Ready</span>
+              </div>
+              <div id="sp-e-out" class="output-box">Click "Generate Essay" to create a structured essay with Thesis, Body Paragraphs &amp; Conclusion...</div>
+              <div class="btn-row">
+                <button class="btn btn-secondary copy-target" data-target="sp-e-out">📋 Copy Essay</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Agent 5: Note Maker Agent -->
+        <div id="spectab-note" class="subpanel">
+          <div class="grid-2">
+            <div class="card">
+              <div class="form-group">
+                <label for="sp-n-topic">Topic or Paste Study Material (নোটের বিষয় বা টেক্সট)</label>
+                <textarea id="sp-n-topic" rows="3">Neuromarketing principles: Loss Aversion, Price Anchoring, Social Proof, and Cognitive Fluency</textarea>
+              </div>
+              <div class="grid-2">
+                <div class="form-group">
+                  <label for="sp-n-fmt">Note Style</label>
+                  <select id="sp-n-fmt">
+                    <option value="Cornell Notes + Summary">Cornell Notes + Summary</option>
+                    <option value="Exam Bullet Points & Definitions">Exam Bullet Points &amp; Definitions</option>
+                    <option value="Q&A Flashcards">Q&amp;A Flashcards</option>
+                    <option value="1-Page Revision Cheat Sheet">1-Page Revision Cheat Sheet</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="sp-n-lang">Language (ভাষা)</label>
+                  <select id="sp-n-lang">
+                    <option value="both" selected>Both (বাংলা + English)</option>
+                    <option value="bn">বাংলা Only</option>
+                    <option value="en">English Only</option>
+                  </select>
+                </div>
+              </div>
+              <button id="btn-sp-note" class="btn" style="width:100%;">📒 Generate Smart Study Notes</button>
+            </div>
+            <div class="card">
+              <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+                <strong style="font-size:13px;">Generated Notes</strong>
+                <span class="badge badge-green" id="sp-n-engine">Ready</span>
+              </div>
+              <div id="sp-n-out" class="output-box">Click "Generate Smart Study Notes" for exam-ready summaries &amp; revision flashcards...</div>
+              <div class="btn-row">
+                <button class="btn btn-secondary copy-target" data-target="sp-n-out">📋 Copy Notes</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Agent 6: Book Cover Maker Agent -->
+        <div id="spectab-bookcover" class="subpanel">
+          <div class="grid-2">
+            <div class="card">
+              <div class="form-group">
+                <label for="sp-b-title">Book Title (বইয়ের নাম)</label>
+                <input type="text" id="sp-b-title" value="AI Marketing Mastery" />
+              </div>
+              <div class="form-group">
+                <label for="sp-b-sub">Subtitle (সাবটাইটেল)</label>
+                <input type="text" id="sp-b-sub" value="Neuromarketing &amp; Free AI Growth Playbook" />
+              </div>
+              <div class="grid-2">
+                <div class="form-group">
+                  <label for="sp-b-author">Author Name (লেখকের নাম)</label>
+                  <input type="text" id="sp-b-author" value="Anwar Hossain" />
+                </div>
+                <div class="form-group">
+                  <label for="sp-b-genre">Book Genre</label>
+                  <select id="sp-b-genre">
+                    <option value="Business & Marketing">Business &amp; Marketing</option>
+                    <option value="Self-Help & Motivation">Self-Help &amp; Motivation</option>
+                    <option value="Fiction & Thriller">Fiction &amp; Thriller</option>
+                    <option value="Academic & Textbook">Academic &amp; Textbook</option>
+                    <option value="Sci-Fi & Fantasy">Sci-Fi &amp; Fantasy</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="sp-b-mood">Cover Visual Mood</label>
+                <select id="sp-b-mood">
+                  <option value="luxury royal gold and deep navy">Luxury Royal Gold &amp; Deep Navy</option>
+                  <option value="clean minimalist off-white and black">Minimalist Off-White &amp; Black</option>
+                  <option value="dramatic cinematic dark thriller">Dramatic Dark Cinematic</option>
+                  <option value="vibrant modern emerald and sunset">Vibrant Modern Emerald</option>
+                </select>
+              </div>
+              <button id="btn-sp-book" class="btn" style="width:100%;">📕 Generate Live AI Book Cover + Blurb</button>
+            </div>
+            <div class="card">
+              <div id="sp-b-preview"></div>
+              <div id="sp-b-out" class="output-box" style="min-height:160px;max-height:260px;">Click "Generate Live AI Book Cover + Blurb" to create your live 2:3 book cover mockup &amp; back-cover blurb!</div>
+              <div class="btn-row">
+                <a id="btn-sp-book-dl" href="#" target="_blank" rel="noopener" class="btn btn-secondary" style="text-decoration:none;display:none;">💾 Download Cover Artwork</a>
+                <a href="https://www.canva.com/create/book-covers/" target="_blank" rel="noopener" class="btn btn-accent" style="text-decoration:none;">🎨 Customize in Canva Book Covers ↗</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 0C. 9 FREE AIs HUB (GEMINI, CHATGPT, GROK, CLAUDE, DEEPSEEK, LLAMA + 3 OTHER FREE AIs) -->
+      <section id="panel-free-ai-hub" class="panel">
+        <div class="section-header">
+          <h2>🌐 9 Free AI Platforms Hub (Zero Payment • Ready in 1 Click)</h2>
+          <p>Direct 1-click access to <strong>Gemini, ChatGPT, Grok, Claude Free, DeepSeek, Meta Llama</strong> + <strong>3 Extra 100% Free Unlimited AIs</strong> (Duck.ai, Qwen Chat, HuggingChat). Prepare your prompt once below, copy it, and launch any AI freely!</p>
+        </div>
+
+        <div class="card" style="margin-bottom:18px;">
+          <div class="form-group" style="margin-bottom:10px;">
+            <label for="hub-quick-prompt">Quick Prompt Pad (Write once → Copy → Paste into any Free AI below)</label>
+            <textarea id="hub-quick-prompt" rows="2" placeholder="e.g., Write a high-converting Facebook & Instagram ad in Bangla for Organic Honey with 30% discount..."></textarea>
+          </div>
+          <div class="btn-row" style="margin-top:0;">
+            <button id="btn-copy-hub-prompt" class="btn">Copy Prompt to Clipboard</button>
+            <button id="btn-clear-hub-prompt" class="btn btn-secondary">Clear</button>
+          </div>
+        </div>
+
+        <div id="free-ai-hub-grid" class="grid-3"></div>
+      </section>
+
+      <!-- 1. AI MARKETING AGENT (INTERACTIVE WIZARD) -->
+      <section id="panel-agent" class="panel">
+        <div class="section-header" style="display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:12px;">
+          <div>
+            <h2>🤖 ANWAR_AI_MARKETING — Pro Interactive Agent</h2>
+            <p>Tell me what you're looking for step-by-step — I will ask smart discovery questions and build pro-level campaigns, Bangla/English copy, video scripts, AI prompts & follow-up sequences.</p>
+          </div>
+          <button id="btn-restart-wizard" class="btn btn-accent">🎯 Start New Interactive Brief</button>
+        </div>
+
+        <div class="card">
+          <div class="chat-wrap">
+            <div class="chat-messages" id="chat-messages"></div>
+
+            <form id="chat-form" class="chat-input-row">
+              <input type="text" id="chat-input" placeholder="Type your answer or ask anything in English or বাংলা..." autocomplete="off" required />
+              <button type="submit" class="btn">Send 🚀</button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- 1P. PRODUCT MARKETING STUDIO -->
+      <section id="panel-product-marketing" class="panel">
+        <div class="section-header">
+          <h2>🛍️ Product Marketing Studio (বাংলা + English)</h2>
+          <p>Build complete physical & digital product launch kits: 4Ps/FAB positioning, neuromarketing combo pricing, ready ad copy, and unboxing Reels hooks.</p>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <div class="form-group">
+              <label for="pm-name">Product Name (পণ্যের নাম)</label>
+              <input type="text" id="pm-name" value="Organic Sundarban Honey" />
+            </div>
+            <div class="grid-2">
+              <div class="form-group">
+                <label for="pm-cat">Product Category</label>
+                <select id="pm-cat">
+                  <option value="Physical / E-Commerce">Physical / E-Commerce</option>
+                  <option value="Beauty & Skincare">Beauty & Skincare</option>
+                  <option value="Electronics & Gadgets">Electronics & Gadgets</option>
+                  <option value="Food & Organic">Food & Organic</option>
+                  <option value="Fashion & Apparel">Fashion & Apparel</option>
+                  <option value="Digital Product / Course">Digital Product / Course</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="pm-lang">Language (ভাষা)</label>
+                <select id="pm-lang">
+                  <option value="both" selected>Both (বাংলা + English)</option>
+                  <option value="bn">বাংলা Only</option>
+                  <option value="en">English Only</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="pm-usp">Main USP / Key Feature (মূল বৈশিষ্ট্য)</label>
+              <input type="text" id="pm-usp" value="100% pure lab-tested natural honey with zero added sugar" />
+            </div>
+            <div class="form-group">
+              <label for="pm-offer">Price & Offer Hook (মূল্য ও অফার)</label>
+              <input type="text" id="pm-offer" value="৳1,190 (Regular ৳1,650) + Free Home Delivery on 2-Pack" />
+            </div>
+            <button id="btn-gen-pm" class="btn" style="width:100%;">🛍️ Generate Product Marketing Plan</button>
+          </div>
+          <div class="card">
+            <div id="pm-output" class="output-box">Click "Generate Product Marketing Plan" to build your complete product launch kit...</div>
+            <div class="btn-row">
+              <button class="btn btn-secondary copy-target" data-target="pm-output">📋 Copy Plan</button>
+              <button id="btn-speak-pm" class="btn btn-accent">🔊 Listen Preview</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 1S. SERVICE MARKETING STUDIO -->
+      <section id="panel-service-marketing" class="panel">
+        <div class="section-header">
+          <h2>🤝 Service Marketing Studio (বাংলা + English)</h2>
+          <p>Build high-trust service marketing blueprints: 7Ps trust architecture, free audit lead magnets, bilingual lead-gen ads, and client closing pitches.</p>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <div class="form-group">
+              <label for="sm-name">Service Name (সার্ভিসের নাম)</label>
+              <input type="text" id="sm-name" value="AI Digital Marketing & Ad Management" />
+            </div>
+            <div class="grid-2">
+              <div class="form-group">
+                <label for="sm-type">Service Industry</label>
+                <select id="sm-type">
+                  <option value="Agency / Consulting / Freelance">Agency / Consulting / Freelance</option>
+                  <option value="Clinic / Healthcare / Salon">Clinic / Healthcare / Salon</option>
+                  <option value="Coaching / Education / Training">Coaching / Education / Training</option>
+                  <option value="Local Service / Real Estate / Interior">Local Service / Real Estate / Interior</option>
+                  <option value="Software / B2B Service">Software / B2B Service</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="sm-lang">Language (ভাষা)</label>
+                <select id="sm-lang">
+                  <option value="both" selected>Both (বাংলা + English)</option>
+                  <option value="bn">বাংলা Only</option>
+                  <option value="en">English Only</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="sm-client">Ideal Client (টার্গেট ক্লায়েন্ট)</label>
+              <input type="text" id="sm-client" value="E-commerce founders & local business owners" />
+            </div>
+            <div class="form-group">
+              <label for="sm-proof">Trust Proof / Guarantee (বিশ্বাসের প্রমাণ)</label>
+              <input type="text" id="sm-proof" value="Proven 3x+ ROAS case studies + Free 15-min Strategy Audit" />
+            </div>
+            <button id="btn-gen-sm" class="btn" style="width:100%;">🤝 Generate Service Marketing Plan</button>
+          </div>
+          <div class="card">
+            <div id="sm-output" class="output-box">Click "Generate Service Marketing Plan" to build your complete service authority & lead-gen kit...</div>
+            <div class="btn-row">
+              <button class="btn btn-secondary copy-target" data-target="sm-output">📋 Copy Plan</button>
+              <button id="btn-speak-sm" class="btn btn-accent">🔊 Listen Preview</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 1A. MARKETING TRAINING PROGRAM (SCHEDULE + CHAPTER + EXAM + RETAKE GATE) -->
+      <section id="panel-training" class="panel">
+        <div class="section-header" style="display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:12px;">
+          <div>
+            <h2>🎓 Pro Marketing Training Program (12-Day Schedule & Exams)</h2>
+            <p>Complete each chapter in order, pass the chapter exam (≥75%) to unlock the next chapter — if you fail, you'll be advised to retake the chapter until you master it!</p>
+          </div>
+          <button id="btn-reset-training" class="btn btn-secondary">🔄 Reset Progress</button>
+        </div>
+
+        <div class="card" style="margin-bottom:18px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;font-size:13px;font-weight:700;">
+            <span>📊 Full Training Schedule Progress</span>
+            <span id="training-pct-label" style="color:#0f766e;">0% Completed (0 / 6 Chapters Passed)</span>
+          </div>
+          <div class="progress-bar-wrap">
+            <div class="progress-bar-fill" id="training-progress-bar"></div>
+          </div>
+        </div>
+
+        <!-- 6-Chapter Schedule Grid -->
+        <div id="training-schedule-grid" class="schedule-grid"></div>
+
+        <!-- Active Chapter Lesson / Exam Workspace -->
+        <div id="training-stage" class="card"></div>
+
+        <!-- Certificate Banner (shown when all 6 chapters are passed) -->
+        <div id="training-cert" class="cert-card" style="display:none;"></div>
+      </section>
+
+      <!-- 1B. FACEBOOK CONTENT STUDIO -->
+      <section id="panel-facebook" class="panel">
+        <div class="section-header">
+          <h2>📘 Facebook Content Generator (বাংলা + English)</h2>
+          <p>Create viral Facebook posts, 30s Reels scripts, ad copy, and 5-slide carousels powered by Neuromarketing hooks.</p>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <div class="form-group">
+              <label for="fb-topic">Topic / Product / Offer (বিষয় বা পণ্য)</label>
+              <input type="text" id="fb-topic" value="Organic Skincare Serum — 30% Launch Offer" />
+            </div>
+            <div class="form-group">
+              <label for="fb-type">Facebook Content Format</label>
+              <select id="fb-type">
+                <option value="Viral Facebook Post">Viral Facebook Feed Post</option>
+                <option value="Facebook Reels Script (30s)">Facebook Reels Script (30s)</option>
+                <option value="5-Slide Carousel Plan">5-Slide Carousel Plan</option>
+                <option value="High-Converting Facebook Ad">High-Converting Facebook Ad</option>
+              </select>
+            </div>
+            <div class="grid-2">
+              <div class="form-group">
+                <label for="fb-lang">Language (ভাষা)</label>
+                <select id="fb-lang">
+                  <option value="both" selected>Both (বাংলা + English)</option>
+                  <option value="bn">বাংলা Only</option>
+                  <option value="en">English Only</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="fb-neuro">Neuromarketing Hook</label>
+                <select id="fb-neuro">
+                  <option value="curiosity">Curiosity Gap</option>
+                  <option value="lossAversion">Loss Aversion (2x Pain)</option>
+                  <option value="socialProof">Social Proof</option>
+                  <option value="scarcity">Scarcity & FOMO</option>
+                </select>
+              </div>
+            </div>
+            <button id="btn-gen-fb" class="btn" style="width:100%;">📘 Generate Facebook Content</button>
+          </div>
+          <div class="card">
+            <div id="fb-output" class="output-box">Click "Generate Facebook Content" to build your ready-to-post Facebook content...</div>
+            <div class="btn-row">
+              <button class="btn btn-secondary copy-target" data-target="fb-output">📋 Copy Content</button>
+              <button id="btn-speak-fb" class="btn btn-accent">🔊 Listen Preview</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 1C. YOUTUBE CONTENT STUDIO -->
+      <section id="panel-youtube" class="panel">
+        <div class="section-header">
+          <h2>▶️ YouTube Content Generator (বাংলা + English)</h2>
+          <p>Generate High-CTR YouTube titles, thumbnail concepts + AI prompts, full scripts / Shorts scripts, and SEO tags.</p>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <div class="form-group">
+              <label for="yt-topic">Video Topic / Product / Niche (ভিডিওর বিষয়)</label>
+              <input type="text" id="yt-topic" value="How to Grow a Business Using Free AI Tools" />
+            </div>
+            <div class="grid-2">
+              <div class="form-group">
+                <label for="yt-format">YouTube Format</label>
+                <select id="yt-format">
+                  <option value="Full YouTube Video (5–10 min)">Full YouTube Video (5–10 min)</option>
+                  <option value="YouTube Shorts (60s Viral)">YouTube Shorts (60s Viral)</option>
+                  <option value="Product Review & Sales Video">Product Review & Sales Video</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="yt-lang">Language (ভাষা)</label>
+                <select id="yt-lang">
+                  <option value="both" selected>Both (বাংলা + English)</option>
+                  <option value="bn">বাংলা Only</option>
+                  <option value="en">English Only</option>
+                </select>
+              </div>
+            </div>
+            <button id="btn-gen-yt" class="btn" style="width:100%;">▶️ Generate YouTube Content</button>
+          </div>
+          <div class="card">
+            <div id="yt-output" class="output-box">Click "Generate YouTube Content" to get viral titles, thumbnail ideas, script & SEO tags...</div>
+            <div class="btn-row">
+              <button class="btn btn-secondary copy-target" data-target="yt-output">📋 Copy Content</button>
+              <button id="btn-speak-yt" class="btn btn-accent">🔊 Listen Preview</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 1D. INSTAGRAM CONTENT MAKING (PURE TEXT OUTPUT) -->
+      <section id="panel-instagram" class="panel">
+        <div class="section-header">
+          <h2>📸 Instagram Content Maker (Pure Text • বাংলা &amp; English)</h2>
+          <p>Enter your topic, audience, format, and offer below — generates <strong>100% clean pure plain text</strong> ready to paste straight into Instagram.</p>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <div class="form-group">
+              <label for="ig-topic">Product / Topic / Niche (পণ্যের নাম বা বিষয়) *</label>
+              <input type="text" id="ig-topic" placeholder="e.g., Handmade Leather Wallet / Fitness Coaching / Skincare" />
+            </div>
+            <div class="form-group">
+              <label for="ig-audience">Target Audience (টার্গেট অডিয়েন্স)</label>
+              <input type="text" id="ig-audience" placeholder="e.g., Young professionals, Fashion lovers, Students" />
+            </div>
+            <div class="grid-2">
+              <div class="form-group">
+                <label for="ig-format">Instagram Format</label>
+                <select id="ig-format">
+                  <option value="Instagram Post Caption">Instagram Post Caption</option>
+                  <option value="Instagram Reels Script (30s)">Instagram Reels Script (30s)</option>
+                  <option value="Instagram Carousel (5 Slides)">Instagram Carousel (5 Slides)</option>
+                  <option value="Instagram Story Sequence (4 Frames)">Instagram Story Sequence (4 Frames)</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="ig-lang">Language (ভাষা)</label>
+                <select id="ig-lang">
+                  <option value="both" selected>Both (বাংলা + English)</option>
+                  <option value="bn">বাংলা Only</option>
+                  <option value="en">English Only</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="ig-offer">Offer / Call-to-Action (অফার বা CTA)</label>
+              <input type="text" id="ig-offer" placeholder="e.g., 25% OFF Today + DM 'ORDER' to grab yours" />
+            </div>
+            <button id="btn-gen-ig" class="btn" style="width:100%;">Generate Pure Text Instagram Content</button>
+          </div>
+          <div class="card">
+            <label style="font-size:13px;font-weight:700;color:#292524;display:block;margin-bottom:8px;">Pure Text Output (Ready to Copy &amp; Paste)</label>
+            <div id="ig-output" class="output-box">Enter your inputs on the left and click "Generate Pure Text Instagram Content".</div>
+            <div class="btn-row">
+              <button class="btn btn-secondary copy-target" data-target="ig-output">Copy Pure Text</button>
+              <button id="btn-dl-ig" class="btn btn-secondary">Download .TXT</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 1E. ANY PROMOTIONAL CONTENT MAKING (PURE TEXT OUTPUT) -->
+      <section id="panel-any-promo" class="panel">
+        <div class="section-header">
+          <h2>📣 Any Promotional Content Maker (Pure Text • বাংলা &amp; English)</h2>
+          <p>Enter your business, offer, and channel — generates <strong>100% pure plain text</strong> promotional content for any platform or medium.</p>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <div class="form-group">
+              <label for="ap-name">Business / Product / Service / Event Name (নাম) *</label>
+              <input type="text" id="ap-name" placeholder="e.g., Grand Eid Fashion Sale / Royal Cafe / Spoken English Batch" />
+            </div>
+            <div class="grid-2">
+              <div class="form-group">
+                <label for="ap-channel">Promotional Channel</label>
+                <select id="ap-channel">
+                  <option value="All-Purpose Promotional Copy">All-Purpose Promotional Copy</option>
+                  <option value="SMS / WhatsApp Broadcast">SMS / WhatsApp Broadcast</option>
+                  <option value="Print Flyer / Banner / Leaflet">Print Flyer / Banner / Leaflet</option>
+                  <option value="Radio / Mic Announcement Script">Radio / Mic Announcement Script</option>
+                  <option value="Website / App Push Notification">Website / App Push Notification</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="ap-lang">Language (ভাষা)</label>
+                <select id="ap-lang">
+                  <option value="both" selected>Both (বাংলা + English)</option>
+                  <option value="bn">বাংলা Only</option>
+                  <option value="en">English Only</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="ap-audience">Target Audience (টার্গেট ক্রেতা)</label>
+              <input type="text" id="ap-audience" placeholder="e.g., Local families, Online shoppers, Students" />
+            </div>
+            <div class="form-group">
+              <label for="ap-offer">Offer / Discount / Deadline (অফার ও সময়সীমা)</label>
+              <input type="text" id="ap-offer" placeholder="e.g., Flat 30% OFF until Friday + Free Gift" />
+            </div>
+            <div class="form-group">
+              <label for="ap-benefit">Main Benefit / Why Buy Now (মূল সুবিধা)</label>
+              <input type="text" id="ap-benefit" placeholder="e.g., Best quality at lowest price with fast delivery" />
+            </div>
+            <button id="btn-gen-ap" class="btn" style="width:100%;">Generate Pure Text Promotional Content</button>
+          </div>
+          <div class="card">
+            <label style="font-size:13px;font-weight:700;color:#292524;display:block;margin-bottom:8px;">Pure Text Output (Ready to Copy &amp; Paste)</label>
+            <div id="ap-output" class="output-box">Enter your promotional details on the left and click "Generate Pure Text Promotional Content".</div>
+            <div class="btn-row">
+              <button class="btn btn-secondary copy-target" data-target="ap-output">Copy Pure Text</button>
+              <button id="btn-dl-ap" class="btn btn-secondary">Download .TXT</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. BILINGUAL PROMO GENERATOR (BANGLA + ENGLISH) -->
+      <section id="panel-promo" class="panel">
+        <div class="section-header">
+          <h2>✍️ Bilingual Marketing Promo Text Generator (বাংলা + English)</h2>
+          <p>Generate high-converting ad copy, Reels scripts, WhatsApp broadcasts, and A/B test headlines powered by Marketing Frameworks + Neuromarketing triggers.</p>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <div class="form-group">
+              <label for="promo-product">Product / Service Name (পণ্যের নাম)</label>
+              <input type="text" id="promo-product" placeholder="e.g., Organic Honey / AI Marketing Course / Smart Watch" value="Organic Sundarban Honey" />
+            </div>
+            <div class="form-group">
+              <label for="promo-audience">Target Audience (টার্গেট ক্রেতা)</label>
+              <input type="text" id="promo-audience" placeholder="e.g., Health-conscious families, Students, Business owners" value="Health-conscious families" />
+            </div>
+            <div class="form-group">
+              <label for="promo-benefit">Main Benefit / Transformation (মূল সুবিধা)</label>
+              <input type="text" id="promo-benefit" placeholder="e.g., 100% pure immunity boost without added sugar" value="100% pure natural immunity boost with zero added sugar" />
+            </div>
+            <div class="form-group">
+              <label for="promo-offer">Offer / Price / Discount (অফার ও মূল্য)</label>
+              <input type="text" id="promo-offer" placeholder="e.g., 30% OFF + Free Home Delivery Today" value="30% OFF + Free Home Delivery Today Only" />
+            </div>
+
+            <div class="grid-2">
+              <div class="form-group">
+                <label for="promo-lang">Output Language (ভাষা)</label>
+                <select id="promo-lang">
+                  <option value="both" selected>Both (বাংলা + English)</option>
+                  <option value="bn">বাংলা (Bangla Only)</option>
+                  <option value="en">English Only</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="promo-platform">Platform</label>
+                <select id="promo-platform">
+                  <option value="Facebook / Instagram Ad">Facebook / Instagram Ad</option>
+                  <option value="TikTok / Reels Script">TikTok / Reels Script</option>
+                  <option value="WhatsApp / SMS Broadcast">WhatsApp / SMS Broadcast</option>
+                  <option value="Email Campaign">Email Campaign</option>
+                  <option value="Landing Page Hero">Landing Page Hero</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="grid-2">
+              <div class="form-group">
+                <label for="promo-framework">Marketing Logic</label>
+                <select id="promo-framework">
+                  <option value="AIDA">AIDA (Attention-Interest-Desire-Action)</option>
+                  <option value="PAS">PAS (Problem-Agitate-Solution)</option>
+                  <option value="HSO">Hook → Story → Offer</option>
+                  <option value="FAB">FAB (Features-Advantages-Benefits)</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="promo-neuro">Neuromarketing Trigger</label>
+                <select id="promo-neuro">
+                  <option value="scarcity">Scarcity & Urgency (FOMO)</option>
+                  <option value="lossAversion">Loss Aversion (2x Fear of Loss)</option>
+                  <option value="socialProof">Social Proof & Bandwagon</option>
+                  <option value="anchoring">Price Anchoring (High Value)</option>
+                  <option value="curiosity">Curiosity Gap (Zeigarnik)</option>
+                  <option value="authority">Authority & Trust</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="promo-tone">Brand Tone</label>
+              <select id="promo-tone">
+                <option value="urgent">Urgent & Direct-Response</option>
+                <option value="emotional">Warm & Emotional</option>
+                <option value="luxury">Premium & Luxury</option>
+                <option value="bold">Bold & Energetic</option>
+                <option value="friendly">Friendly & Conversational</option>
+              </select>
+            </div>
+
+            <button id="btn-generate-promo" class="btn" style="width:100%;">✨ Generate Bangla & English Promo</button>
+          </div>
+
+          <div class="card">
+            <label style="font-size:13px;font-weight:700;color:#292524;display:block;margin-bottom:8px;">Generated Marketing Copy</label>
+            <div id="promo-output" class="output-box">Click "Generate Bangla & English Promo" to create your high-converting marketing text...</div>
+            <div class="btn-row">
+              <button id="btn-copy-promo" class="btn btn-secondary">📋 Copy Text</button>
+              <button id="btn-download-promo" class="btn btn-secondary">💾 Export .TXT</button>
+              <button id="btn-speak-promo" class="btn btn-accent">🔊 Listen Audio Preview</button>
+              <button id="btn-stop-speech" class="btn btn-secondary">⏹ Stop Audio</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. AI CREATIVE STUDIO (PICTURE + AUDIO + VIDEO) -->
+      <section id="panel-studio" class="panel">
+        <div class="section-header">
+          <h2>🎬 AI Creative Studio (Picture + Audio + Video)</h2>
+          <p>Build pro-grade prompts, scripts, live voice previews, and storyboards ready to use in free AI tools.</p>
+        </div>
+
+        <div class="subtabs">
+          <button class="subtab-btn active" data-subtab="pic">🖼️ Make Picture (AI Image)</button>
+          <button class="subtab-btn" data-subtab="aud">🎙️ Generate Audio & Jingle</button>
+          <button class="subtab-btn" data-subtab="vid">🎥 Generate Video Blueprint</button>
+        </div>
+
+        <!-- Picture Sub-panel -->
+        <div id="subtab-pic" class="subpanel active">
+          <div class="grid-2">
+            <div class="card">
+              <div class="form-group">
+                <label for="img-subject">Product / Scene Description</label>
+                <input type="text" id="img-subject" value="Sleek matte-black wireless earbuds floating with water droplets" />
+              </div>
+              <div class="form-group">
+                <label for="img-style">Visual Style</label>
+                <select id="img-style">
+                  <option value="photorealistic studio product">Photorealistic Studio Product</option>
+                  <option value="3D glossy commercial render">3D Glossy Commercial Render</option>
+                  <option value="minimalist luxury poster">Minimalist Luxury Poster</option>
+                  <option value="vibrant ecommerce social media ad">Vibrant Ecommerce Social Ad</option>
+                  <option value="festive Eid & Bangla celebration">Festive Bangla Celebration</option>
+                </select>
+              </div>
+              <div class="grid-2">
+                <div class="form-group">
+                  <label for="img-mood">Lighting & Mood</label>
+                  <select id="img-mood">
+                    <option value="dramatic golden hour">Dramatic Golden Hour</option>
+                    <option value="bright clean minimalist">Bright Clean Minimalist</option>
+                    <option value="cyberpunk neon glow">Cyberpunk Neon Glow</option>
+                    <option value="warm cozy lifestyle">Warm Cozy Lifestyle</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="img-ratio">Aspect Ratio</label>
+                  <select id="img-ratio">
+                    <option value="1:1">1:1 (Instagram / FB Feed)</option>
+                    <option value="9:16">9:16 (Reels / TikTok / Story)</option>
+                    <option value="16:9">16:9 (YouTube Thumbnail)</option>
+                    <option value="4:5">4:5 (High-CTR FB Ad)</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="img-headline">Optional Headline Text on Poster (Best for Ideogram)</label>
+                <input type="text" id="img-headline" placeholder="e.g., MEGA SALE 50% OFF" />
+              </div>
+              <button id="btn-gen-img" class="btn" style="width:100%;">🎨 Generate AI Image Prompt</button>
+            </div>
+            <div class="card">
+              <div id="img-output" class="output-box">Your optimized AI Image prompt & design tips will appear here...</div>
+              <div class="btn-row">
+                <button class="btn btn-secondary copy-target" data-target="img-output">📋 Copy Prompt</button>
+                <a href="https://ideogram.ai" target="_blank" rel="noopener" class="btn btn-accent">Open Ideogram ↗</a>
+                <a href="https://leonardo.ai" target="_blank" rel="noopener" class="btn btn-secondary">Open Leonardo ↗</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Audio Sub-panel -->
+        <div id="subtab-aud" class="subpanel">
+          <div class="grid-2">
+            <div class="card">
+              <div class="form-group">
+                <label for="aud-product">Brand / Product Name</label>
+                <input type="text" id="aud-product" value="Anwar AI Marketing" />
+              </div>
+              <div class="form-group">
+                <label for="aud-offer">Main Offer / Hook</label>
+                <input type="text" id="aud-offer" value="Flat 40% Off + Free Delivery" />
+              </div>
+              <div class="grid-2">
+                <div class="form-group">
+                  <label for="aud-duration">Duration</label>
+                  <select id="aud-duration">
+                    <option value="15s">15 Seconds (Story/Short)</option>
+                    <option value="30s" selected>30 Seconds (Reels/Ad)</option>
+                    <option value="60s">60 Seconds (Explainer)</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="aud-lang">Script & Voice Language</label>
+                  <select id="aud-lang">
+                    <option value="both">Both (বাংলা + English)</option>
+                    <option value="bn">বাংলা (Bangla)</option>
+                    <option value="en">English</option>
+                  </select>
+                </div>
+              </div>
+              <button id="btn-gen-aud" class="btn" style="width:100%;">🎙️ Generate Voiceover & Jingle Prompt</button>
+            </div>
+            <div class="card">
+              <div id="aud-output" class="output-box">Generate a timed voiceover script + Suno AI jingle prompt, then play it live!</div>
+              <div class="btn-row">
+                <button class="btn btn-secondary copy-target" data-target="aud-output">📋 Copy Script</button>
+                <button id="btn-play-aud" class="btn btn-accent">🔊 Play Live Voiceover</button>
+                <a href="https://suno.com" target="_blank" rel="noopener" class="btn btn-secondary">Open Suno AI ↗</a>
+                <a href="https://elevenlabs.io" target="_blank" rel="noopener" class="btn btn-secondary">ElevenLabs ↗</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Video Sub-panel -->
+        <div id="subtab-vid" class="subpanel">
+          <div class="grid-2">
+            <div class="card">
+              <div class="form-group">
+                <label for="vid-product">Product / Service</label>
+                <input type="text" id="vid-product" value="Smart Fitness Watch" />
+              </div>
+              <div class="form-group">
+                <label for="vid-goal">Campaign Goal</label>
+                <input type="text" id="vid-goal" value="Get instant inbox orders from Facebook & TikTok Reels" />
+              </div>
+              <div class="grid-2">
+                <div class="form-group">
+                  <label for="vid-style">Video Format</label>
+                  <select id="vid-style">
+                    <option value="Fast-Paced TikTok/Reels Ad">Fast-Paced TikTok/Reels Ad</option>
+                    <option value="Cinematic Luxury Commercial">Cinematic Luxury Commercial</option>
+                    <option value="UGC Customer Testimonial">UGC Customer Testimonial</option>
+                    <option value="Product Unboxing & Demo">Product Unboxing & Demo</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="vid-duration">Video Length</label>
+                  <select id="vid-duration">
+                    <option value="15s">15 Seconds</option>
+                    <option value="30s" selected>30 Seconds</option>
+                    <option value="60s">60 Seconds</option>
+                  </select>
+                </div>
+              </div>
+              <button id="btn-gen-vid" class="btn" style="width:100%;">🎬 Generate AI Video Storyboard</button>
+            </div>
+            <div class="card">
+              <div id="vid-output" class="output-box">Your scene-by-scene storyboard & Kling/Hailuo/Runway video prompts will appear here...</div>
+              <div class="btn-row">
+                <button class="btn btn-secondary copy-target" data-target="vid-output">📋 Copy Blueprint</button>
+                <a href="https://klingai.com" target="_blank" rel="noopener" class="btn btn-accent">Open Kling AI ↗</a>
+                <a href="https://www.capcut.com" target="_blank" rel="noopener" class="btn btn-secondary">Open CapCut ↗</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. ADMIN PANEL (PROTECTS FREE AI TOOLS, MARKETING LOGICS & NEUROMARKETING LAB) -->
+      <section id="panel-admin" class="panel">
+        <div class="section-header">
+          <h2>🔐 Admin Panel</h2>
+          <p>Restricted area. Only Admin can unlock and access <strong>Free AI Tools</strong>, <strong>Marketing Logics</strong>, and <strong>Neuromarketing Lab</strong>.</p>
+        </div>
+
+        <div id="admin-login-card" class="card" style="max-width:460px;">
+          <h3 style="margin-bottom:10px;">🔑 Admin Authentication</h3>
+          <p style="font-size:13px;color:#57534e;margin-bottom:14px;">Enter the Admin Password to unlock hidden Admin tools &amp; frameworks.</p>
+          <form id="admin-login-form">
+            <div class="form-group">
+              <label for="admin-password-input">Admin Password</label>
+              <input type="password" id="admin-password-input" placeholder="Enter Admin Password..." autocomplete="off" required />
+            </div>
+            <div id="admin-login-error" style="color:#b91c1c;font-size:13px;margin-bottom:10px;display:none;">❌ Invalid Admin Password. Access denied.</div>
+            <button type="submit" class="btn" style="width:100%;">🔓 Unlock Admin Panel</button>
+          </form>
+        </div>
+
+        <div id="admin-unlocked-card" class="card" style="display:none;">
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:14px;">
+            <div>
+              <span class="badge badge-green">✅ Admin Authenticated</span>
+              <h3 style="margin-top:8px;">Welcome, Admin!</h3>
+              <p style="font-size:13.5px;color:#57534e;margin-top:4px;">Your Admin-only buttons (<strong>Free AI Tools</strong>, <strong>Marketing Logics</strong>, and <strong>Neuromarketing Lab</strong>) are now unlocked.</p>
+            </div>
+            <button id="btn-admin-logout" class="btn btn-secondary">🔒 Lock &amp; Logout Admin</button>
+          </div>
+          <div class="btn-row">
+            <button id="btn-open-admin-tools" class="btn btn-accent">🧰 Open Free AI Tools (21 Free) →</button>
+            <button id="btn-open-admin-logics" class="btn">📈 Open Marketing Logics (14 Pro + ROI) →</button>
+            <button id="btn-open-admin-neuro" class="btn">🧠 Open Neuromarketing Lab (12 Triggers) →</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. 30 FREE NO-KEY AI MARKETING TOOLS (ADMIN ONLY) -->
+      <section id="panel-tools" class="panel">
+        <div class="section-header">
+          <h2>🧰 30 Truly Free, No-API-Key AI &amp; Creative Tools</h2>
+          <p>100% Free tools requiring <strong>no paid credits &amp; no API keys</strong> — curated for Writing, Pictures, Canva Design, Research Papers, Notes, Audio, and Video.</p>
+        </div>
+
+        <div class="filter-bar">
+          <input type="text" id="tool-search" placeholder="Search 30 free tools (e.g., canva, picture, bangla, research)..." />
+          <button class="chip active-filter" data-cat="All">All (30)</button>
+          <button class="chip" data-cat="Writing & Chat">✍️ Writing &amp; Chat</button>
+          <button class="chip" data-cat="Picture & Image">🎨 Picture &amp; Image</button>
+          <button class="chip" data-cat="Design & Canva">📐 Design &amp; Canva</button>
+          <button class="chip" data-cat="Research & Notes">📄 Research &amp; Notes</button>
+          <button class="chip" data-cat="Audio & Voice">🎙️ Audio &amp; Voice</button>
+          <button class="chip" data-cat="Video & Research">🎬 Video &amp; Research</button>
+        </div>
+
+        <div id="tools-grid" class="grid-3"></div>
+      </section>
+
+      <!-- 5. MARKETING LOGICS HUB + ROI CALCULATOR -->
+      <section id="panel-logics" class="panel">
+        <div class="section-header">
+          <h2>📈 Core Marketing Logics & Campaign ROI Calculator</h2>
+          <p>Proven marketing frameworks with Bangla pro tips + an instant Ad Budget, CPA & ROAS planner.</p>
+        </div>
+
+        <div class="card" style="margin-bottom:20px;">
+          <h3 style="margin-bottom:12px;">🧮 Quick Ad Campaign ROI & ROAS Calculator</h3>
+          <div class="grid-3">
+            <div class="form-group">
+              <label for="calc-budget">Ad Spend Budget ($ or ৳)</label>
+              <input type="number" id="calc-budget" value="10000" min="1" />
+            </div>
+            <div class="form-group">
+              <label for="calc-price">Product Price ($ or ৳)</label>
+              <input type="number" id="calc-price" value="1500" min="1" />
+            </div>
+            <div class="form-group">
+              <label for="calc-orders">Expected Orders</label>
+              <input type="number" id="calc-orders" value="30" min="1" />
+            </div>
+          </div>
+          <div class="stat-grid">
+            <div class="stat-card"><div class="val" id="res-rev">45,000</div><div class="lbl">Total Revenue</div></div>
+            <div class="stat-card"><div class="val" id="res-roas">4.50x</div><div class="lbl">ROAS</div></div>
+            <div class="stat-card"><div class="val" id="res-cpa">333</div><div class="lbl">Cost Per Order (CPA)</div></div>
+            <div class="stat-card"><div class="val" id="res-roi">350%</div><div class="lbl">Gross ROI</div></div>
+          </div>
+        </div>
+
+        <div id="logics-grid" class="grid-2"></div>
+      </section>
+
+      <!-- 6. NEUROMARKETING LAB -->
+      <section id="panel-neuro" class="panel">
+        <div class="section-header">
+          <h2>🧠 Neuromarketing Psychology Lab</h2>
+          <p>12 science-backed cognitive triggers that boost click-through rates, trust, and conversions — complete with English & বাংলা examples.</p>
+        </div>
+
+        <div id="neuro-grid" class="grid-2"></div>
+      </section>
+
+      <!-- Bottom Home Page Footer with BANGLA BOOK Button -->
+      <footer class="card" style="margin-top:26px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;background:linear-gradient(135deg,#fffbeb,#f7f4ec);border:1.5px solid #c9971c;">
+        <div>
+          <strong style="font-size:15px;color:#1c1404;">📚 Bangla Book Library &amp; Resources</strong>
+          <div style="font-size:12.5px;color:#57534e;">Explore the Bangla Book repository directly in 1 click.</div>
+        </div>
+        <a href="https://github.com/MDHOSSAIN7770/bangla-book" target="_blank" rel="noopener" class="btn" style="text-decoration:none;font-size:14px;">📚 BANGLA BOOK ↗</a>
+      </footer>
+    </main>
+  </div>
+
+  <div id="toast" class="toast">Copied to clipboard!</div>
+
+  <script src="data/tools.js"></script>
+  <script src="data/marketing_logic.js"></script>
+  <script src="data/neuromarketing.js"></script>
+  <script src="data/faq_db.js"></script>
+  <script src="data/training_course.js"></script>
+  <script src="js/generator.js"></script>
+  <script src="js/agent.js"></script>
+  <script src="js/consultant.js"></script>
+  <script src="js/specialists.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
